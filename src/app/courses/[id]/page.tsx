@@ -71,8 +71,8 @@ export default function CoursePage({ params }: { params: { id: string } }) {
   const handleEnroll = () => {
     setIsEnrolled(true);
     toast({
-      title: "Enrollment Successful!",
-      description: `You are now enrolled in "${course.title}".`,
+      title: "수강 신청 완료!",
+      description: `"${course.title}" 강좌에 등록되었습니다.`,
     });
   };
 
@@ -80,8 +80,8 @@ export default function CoursePage({ params }: { params: { id: string } }) {
     if (!isEnrolled) {
         toast({
             variant: "destructive",
-            title: "Not Enrolled",
-            description: "You must enroll in the course to track your progress.",
+            title: "수강 미신청",
+            description: "진행 상황을 추적하려면 강좌에 등록해야 합니다.",
         });
         return;
     }
@@ -98,8 +98,8 @@ export default function CoursePage({ params }: { params: { id: string } }) {
     } else {
         toast({
             variant: "destructive",
-            title: "Enroll to View",
-            description: "Please enroll in this course to view the lessons.",
+            title: "수강 신청 후 보기",
+            description: "강의를 보려면 이 강좌에 등록하세요.",
         });
     }
   }
@@ -120,7 +120,7 @@ export default function CoursePage({ params }: { params: { id: string } }) {
                             </p>
                         </div>
                         <h2 className="text-2xl font-bold mb-2 font-headline">{activeLesson.title}</h2>
-                        <p className="text-muted-foreground">This is where the content for the lesson would be displayed. It could be a video player, a document viewer, or an interactive quiz.</p>
+                        <p className="text-muted-foreground">여기에 강의 내용이 표시됩니다. 비디오 플레이어, 문서 뷰어 또는 대화형 퀴즈일 수 있습니다.</p>
                     </div>
                 ) : (
                     <div className="aspect-video bg-muted rounded-lg flex flex-col items-center justify-center p-8 text-center">
@@ -135,7 +135,7 @@ export default function CoursePage({ params }: { params: { id: string } }) {
                           />
                         )}
                         <p className="mt-4 text-lg text-muted-foreground">
-                            {isEnrolled ? "Select a lesson to begin." : "Enroll in this course to start learning."}
+                            {isEnrolled ? "강의를 선택하여 시작하세요." : "이 강좌에 등록하여 학습을 시작하세요."}
                         </p>
                     </div>
                 )}
@@ -148,18 +148,18 @@ export default function CoursePage({ params }: { params: { id: string } }) {
             <div className="sticky top-24 space-y-6">
                 <h1 className="text-3xl font-bold font-headline">{course.title}</h1>
                 <p className="text-muted-foreground">{course.description}</p>
-                <p className="font-medium">Instructor: {course.instructor}</p>
+                <p className="font-medium">강사: {course.instructor}</p>
 
                 {isEnrolled ? (
                     <div className="space-y-2">
                     <div className="flex justify-between text-sm text-muted-foreground">
-                        <span>Course Progress</span>
+                        <span>강좌 진행률</span>
                         <span>{completedLessons} / {totalLessons}</span>
                     </div>
                     <Progress value={progress} />
                     </div>
                 ) : (
-                    <Button onClick={handleEnroll} size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Enroll Now</Button>
+                    <Button onClick={handleEnroll} size="lg" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">지금 수강 신청</Button>
                 )}
                 
                 <Separator />
@@ -182,13 +182,13 @@ export default function CoursePage({ params }: { params: { id: string } }) {
                                     {getIcon(lesson.type)}
                                     <div className="flex-1">
                                         <p className="font-medium">{lesson.title}</p>
-                                        <p className="text-xs text-muted-foreground">{lesson.duration} mins</p>
+                                        <p className="text-xs text-muted-foreground">{lesson.duration} 분</p>
                                     </div>
                                     <Checkbox 
                                         checked={lessonsState.find(l => l.id === lesson.id)?.isCompleted}
                                         onCheckedChange={() => toggleLessonCompletion(lesson.id)}
                                         className="h-5 w-5"
-                                        aria-label={`Mark ${lesson.title} as completed`}
+                                        aria-label={`${lesson.title} 완료로 표시`}
                                     />
                                 </button>
                             </li>

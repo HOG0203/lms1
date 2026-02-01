@@ -2,37 +2,37 @@
   "placeholderImages": [
     {
       "id": "course-1",
-      "description": "A computer screen with code for a web development course.",
+      "description": "웹 개발 강좌 코드가 있는 컴퓨터 화면.",
       "imageUrl": "https://images.unsplash.com/photo-1457305237443-44c3d5a30b89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3ZWIlMjBkZXZlbG9wbWVudHxlbnwwfHx8fDE3Njk5MTQyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "web development"
     },
     {
       "id": "course-2",
-      "description": "Abstract visualization of data for a data science course.",
+      "description": "데이터 과학 강좌를 위한 데이터의 추상적 시각화.",
       "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkYXRhJTIwc2NpZW5jZXxlbnwwfHx8fDE3Njk5MTQyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "data science"
     },
     {
       "id": "course-3",
-      "description": "A person sketching on a tablet for a digital design course.",
+      "description": "디지털 디자인 강좌를 위해 태블릿에 스케치하는 사람.",
       "imageUrl": "https://images.unsplash.com/photo-1476357471311-43c0db9fb2b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWdpdGFsJTIwZGVzaWdufGVufDB8fHx8MTc2OTkxNDI0NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "digital design"
     },
     {
       "id": "course-4",
-      "description": "Business people in a meeting for a project management course.",
+      "description": "프로젝트 관리 강좌를 위해 회의 중인 비즈니스 사람들.",
       "imageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9qZWN0JTIwbWFuYWdlbWVudHxlbnwwfHx8fDE3Njk4NTQwNzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "project management"
     },
     {
       "id": "course-5",
-      "description": "A person writing in a notebook for a creative writing course.",
+      "description": "창의적 글쓰기 강좌를 위해 노트북에 글을 쓰는 사람.",
       "imageUrl": "https://images.unsplash.com/photo-1462642109801-4ac2971a3a51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjcmVhdGl2ZSUyMHdyaXRpbmd8ZW58MHx8fHwxNzY5OTEwOTkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "creative writing"
     },
     {
       "id": "course-6",
-      "description": "Someone holding a camera for a photography course.",
+      "description": "사진 강좌를 위해 카메라를 들고 있는 사람.",
       "imageUrl": "https://images.unsplash.com/photo-1627290815139-62f96a2f7e5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwaG90b2dyYXBoeSUyMGJhc2ljc3xlbnwwfHx8fDE3Njk5MTQyNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "photography basics"
     }

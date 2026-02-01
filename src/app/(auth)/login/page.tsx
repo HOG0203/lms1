@@ -27,10 +27,10 @@ import { useToast } from "@/hooks/use-toast";
 import { Logo } from "@/components/logo";
 
 const formSchema = z.object({
-  email: z.string().email({ message: "Invalid email address." }),
+  email: z.string().email({ message: "유효하지 않은 이메일 주소입니다." }),
   password: z
     .string()
-    .min(6, { message: "Password must be at least 6 characters." }),
+    .min(6, { message: "비밀번호는 6자 이상이어야 합니다." }),
 });
 
 export default function LoginPage() {
@@ -48,8 +48,8 @@ export default function LoginPage() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: "Login Successful",
-      description: "Redirecting you to your dashboard.",
+      title: "로그인 성공",
+      description: "대시보드로 이동합니다.",
     });
     router.push("/");
   }
@@ -60,9 +60,9 @@ export default function LoginPage() {
         <div className="mx-auto mb-4">
           <Logo />
         </div>
-        <CardTitle className="text-2xl font-bold font-headline">Welcome Back</CardTitle>
+        <CardTitle className="text-2xl font-bold font-headline">다시 오신 것을 환영합니다</CardTitle>
         <CardDescription>
-          Enter your email below to login to your account.
+          계정에 로그인하려면 이메일을 입력하세요.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -73,7 +73,7 @@ export default function LoginPage() {
               name="email"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Email</FormLabel>
+                  <FormLabel>이메일</FormLabel>
                   <FormControl>
                     <Input placeholder="name@example.com" {...field} />
                   </FormControl>
@@ -87,12 +87,12 @@ export default function LoginPage() {
               render={({ field }) => (
                 <FormItem>
                   <div className="flex items-center justify-between">
-                    <FormLabel>Password</FormLabel>
+                    <FormLabel>비밀번호</FormLabel>
                     <Link
                       href="#"
                       className="text-sm font-medium text-primary hover:underline"
                     >
-                      Forgot password?
+                      비밀번호를 잊으셨나요?
                     </Link>
                   </div>
                   <FormControl>
@@ -106,14 +106,14 @@ export default function LoginPage() {
               type="submit"
               className="w-full bg-accent text-accent-foreground hover:bg-accent/90"
             >
-              Login
+              로그인
             </Button>
           </form>
         </Form>
         <div className="mt-4 text-center text-sm">
-          Don&apos;t have an account?{" "}
+          계정이 없으신가요?{" "}
           <Link href="/signup" className="font-medium text-primary hover:underline">
-            Sign up
+            가입하기
           </Link>
         </div>
       </CardContent>

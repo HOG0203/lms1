@@ -2,7 +2,7 @@ export type Lesson = {
   id: string;
   title: string;
   type: 'video' | 'document' | 'quiz';
-  duration: number; // in minutes
+  duration: number; // 분 단위
   isCompleted: boolean;
 };
 

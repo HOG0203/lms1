@@ -1,5 +1,5 @@
 # Firebase Studio
 
-This is a NextJS starter in Firebase Studio.
+이것은 Firebase Studio의 NextJS 스타터입니다.
 
-To get started, take a look at src/app/page.tsx.
+시작하려면 src/app/page.tsx를 살펴보세요.

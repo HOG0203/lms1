@@ -24,14 +24,14 @@ export default function Home() {
       <section className="bg-card py-20 md:py-32">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl font-bold tracking-tight text-primary md:text-6xl font-headline">
-            Unlock Your Potential with LearnVerse
+            배움터와 함께 당신의 잠재력을 발휘하세요
           </h1>
           <p className="mt-4 text-lg text-muted-foreground md:text-xl">
-            Explore a universe of knowledge with our expert-led courses.
+            전문가가 진행하는 강좌로 지식의 세계를 탐험해 보세요.
           </p>
           <Button asChild size="lg" className="mt-8 bg-accent text-accent-foreground hover:bg-accent/90">
             <Link href="#courses">
-              Explore Courses <ArrowRight className="ml-2 h-5 w-5" />
+              강좌 둘러보기 <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
           </Button>
         </div>
@@ -40,7 +40,7 @@ export default function Home() {
       <section id="courses" className="py-16 md:py-24">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-12 font-headline">
-            Featured Courses
+            추천 강좌
           </h2>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {courses.map((course) => {
@@ -72,12 +72,12 @@ export default function Home() {
                   <CardContent className="flex-grow">
                     <CardDescription>{course.description}</CardDescription>
                     <p className="text-sm font-medium text-muted-foreground mt-4">
-                      Instructor: {course.instructor}
+                      강사: {course.instructor}
                     </p>
                   </CardContent>
                   <CardFooter>
                     <Button asChild className="w-full" variant="outline">
-                      <Link href={`/courses/${course.id}`}>View Course</Link>
+                      <Link href={`/courses/${course.id}`}>강좌 보기</Link>
                     </Button>
                   </CardFooter>
                 </Card>

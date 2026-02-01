@@ -10,9 +10,9 @@ export function Footer() {
   ];
 
   const footerLinks = [
-    { title: "Company", links: [{ label: "About", url: "#" }, { label: "Careers", url: "#" }, { label: "Press", url: "#" }] },
-    { title: "Resources", links: [{ label: "Blog", url: "#" }, { label: "Help Center", url: "#" }, { label: "Contact", url: "#" }] },
-    { title: "Legal", links: [{ label: "Privacy Policy", url: "#" }, { label: "Terms of Service", url: "#" }] },
+    { title: "회사", links: [{ label: "소개", url: "#" }, { label: "채용", url: "#" }, { label: "언론", url: "#" }] },
+    { title: "자료", links: [{ label: "블로그", url: "#" }, { label: "고객센터", url: "#" }, { label: "문의", url: "#" }] },
+    { title: "법률", links: [{ label: "개인정보 처리방침", url: "#" }, { label: "서비스 이용약관", url: "#" }] },
   ];
 
   return (
@@ -23,7 +23,7 @@ export function Footer() {
             <Link href="/" className="mb-4 inline-block">
               <Logo />
             </Link>
-            <p className="text-muted-foreground text-sm">Expand your knowledge with our expert-led online courses.</p>
+            <p className="text-muted-foreground text-sm">전문가가 진행하는 온라인 강좌로 지식을 넓혀보세요.</p>
           </div>
           <div className="grid gap-8 lg:col-span-9 lg:grid-cols-3">
             {footerLinks.map((section) => (
@@ -52,7 +52,7 @@ export function Footer() {
               </Link>
             ))}
           </div>
-          <p className="mt-4 sm:mt-0 text-sm text-muted-foreground">&copy; {new Date().getFullYear()} LearnVerse, Inc. All rights reserved.</p>
+          <p className="mt-4 sm:mt-0 text-sm text-muted-foreground">&copy; {new Date().getFullYear()} 배움터. 모든 권리 보유.</p>
         </div>
       </div>
     </footer>

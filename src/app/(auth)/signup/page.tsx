@@ -27,11 +27,11 @@ import { useToast } from "@/hooks/use-toast";
 import { Logo } from "@/components/logo";
 
 const formSchema = z.object({
-  name: z.string().min(2, { message: "Name must be at least 2 characters." }),
-  email: z.string().email({ message: "Invalid email address." }),
+  name: z.string().min(2, { message: "이름은 2자 이상이어야 합니다." }),
+  email: z.string().email({ message: "유효하지 않은 이메일 주소입니다." }),
   password: z
     .string()
-    .min(6, { message: "Password must be at least 6 characters." }),
+    .min(6, { message: "비밀번호는 6자 이상이어야 합니다." }),
 });
 
 export default function SignupPage() {
@@ -50,8 +50,8 @@ export default function SignupPage() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: "Account Created",
-      description: "You have successfully signed up.",
+      title: "계정 생성 완료",
+      description: "성공적으로 가입되었습니다.",
     });
     router.push("/login");
   }
@@ -62,9 +62,9 @@ export default function SignupPage() {
         <div className="mx-auto mb-4">
           <Logo />
         </div>
-        <CardTitle className="text-2xl font-bold font-headline">Create an Account</CardTitle>
+        <CardTitle className="text-2xl font-bold font-headline">계정 만들기</CardTitle>
         <CardDescription>
-          Enter your information to create an account.
+          계정을 만들려면 정보를 입력하세요.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -75,9 +75,9 @@ export default function SignupPage() {
               name="name"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Name</FormLabel>
+                  <FormLabel>이름</FormLabel>
                   <FormControl>
-                    <Input placeholder="Your Name" {...field} />
+                    <Input placeholder="이름" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -88,7 +88,7 @@ export default function SignupPage() {
               name="email"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Email</FormLabel>
+                  <FormLabel>이메일</FormLabel>
                   <FormControl>
                     <Input placeholder="name@example.com" {...field} />
                   </FormControl>
@@ -101,7 +101,7 @@ export default function SignupPage() {
               name="password"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Password</FormLabel>
+                  <FormLabel>비밀번호</FormLabel>
                   <FormControl>
                     <Input type="password" placeholder="••••••••" {...field} />
                   </FormControl>
@@ -113,14 +113,14 @@ export default function SignupPage() {
               type="submit"
               className="w-full bg-accent text-accent-foreground hover:bg-accent/90"
             >
-              Create Account
+              계정 만들기
             </Button>
           </form>
         </Form>
         <div className="mt-4 text-center text-sm">
-          Already have an account?{" "}
+          이미 계정이 있으신가요?{" "}
           <Link href="/login" className="font-medium text-primary hover:underline">
-            Login
+            로그인
           </Link>
         </div>
       </CardContent>

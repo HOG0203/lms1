@@ -34,7 +34,7 @@ import { Logo } from "./logo";
 import { Avatar, AvatarFallback, AvatarImage } from "./ui/avatar";
 
 const navLinks = [
-  { href: "/", label: "Courses", icon: LayoutGrid },
+  { href: "/", label: "강좌", icon: LayoutGrid },
 ];
 
 export function Header() {
@@ -56,7 +56,7 @@ export function Header() {
           <DropdownMenuContent className="w-56" align="end" forceMount>
             <DropdownMenuLabel className="font-normal">
               <div className="flex flex-col space-y-1">
-                <p className="text-sm font-medium leading-none">User</p>
+                <p className="text-sm font-medium leading-none">사용자</p>
                 <p className="text-xs leading-none text-muted-foreground">
                   user@example.com
                 </p>
@@ -66,17 +66,17 @@ export function Header() {
             <DropdownMenuGroup>
               <DropdownMenuItem>
                 <User className="mr-2 h-4 w-4" />
-                <span>Profile</span>
+                <span>프로필</span>
               </DropdownMenuItem>
               <DropdownMenuItem>
                 <Settings className="mr-2 h-4 w-4" />
-                <span>Settings</span>
+                <span>설정</span>
               </DropdownMenuItem>
             </DropdownMenuGroup>
             <DropdownMenuSeparator />
             <DropdownMenuItem onClick={() => setIsLoggedIn(false)}>
               <LogOut className="mr-2 h-4 w-4" />
-              <span>Log out</span>
+              <span>로그아웃</span>
             </DropdownMenuItem>
           </DropdownMenuContent>
         </DropdownMenu>
@@ -87,13 +87,13 @@ export function Header() {
         <Button asChild variant="ghost">
           <Link href="/login">
             <LogIn className="mr-2 h-4 w-4" />
-            Login
+            로그인
           </Link>
         </Button>
         <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
           <Link href="/signup">
             <UserPlus className="mr-2 h-4 w-4" />
-            Sign Up
+            가입하기
           </Link>
         </Button>
       </div>
@@ -106,13 +106,13 @@ export function Header() {
         <Button asChild variant="outline" onClick={() => setOpenSheet(false)}>
             <Link href="/login">
               <LogIn className="mr-2 h-4 w-4" />
-              Login
+              로그인
             </Link>
           </Button>
           <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90" onClick={() => setOpenSheet(false)}>
             <Link href="/signup">
               <UserPlus className="mr-2 h-4 w-4" />
-              Sign Up
+              가입하기
             </Link>
           </Button>
       </div>
@@ -144,7 +144,7 @@ export function Header() {
             <SheetTrigger asChild className="md:hidden">
               <Button variant="ghost" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle menu</span>
+                <span className="sr-only">메뉴 열기</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="left">
